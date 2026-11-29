@@ -198,6 +198,7 @@
 {"id": 88409, "ch": "crypto_musk1", "ms": 1795824139000, "symbol": "LTC", "side": "SHORT", "month": "2026-11", "posted": true, "risk_pct": 4.73, "status": "open"}
 {"id": 88415, "ch": "crypto_musk1", "ms": 1795866679000, "symbol": "BTC", "side": "LONG", "month": "2026-11", "posted": true, "risk_pct": 4.873, "status": "open"}
 {"id": 88419, "ch": "crypto_musk1", "ms": 1795878678000, "symbol": "CRV", "side": "LONG", "month": "2026-11", "posted": true, "risk_pct": 4.874, "status": "open"}
+{"id": 88421, "ch": "crypto_musk1", "ms": 1795891757000, "symbol": "BCH", "side": "SHORT", "month": "2026-11", "posted": true, "risk_pct": 4.726, "status": "open"}
 {"id": 6500, "ms": 1788865090000, "symbol": "LTC", "side": "LONG", "month": "2026-09", "status": "closed", "tp1_r": -1.0265061124694377, "scale_r": -1.0265061124694377, "hit": 0, "ch": "erfann_finance"}
 {"id": 6505, "ms": 1789109078000, "symbol": "ATOM", "side": "SHORT", "month": "2026-09", "status": "unfilled", "ch": "erfann_finance"}
 {"id": 6519, "ms": 1789889856000, "symbol": "CELR", "side": "LONG", "month": "2026-09", "status": "closed", "tp1_r": 1.0278444444444428, "scale_r": 1.0352518518518519, "hit": 2, "ch": "erfann_finance"}
@@ -568,11 +569,11 @@
 {"id": 7968, "ch": "erfann_finance", "ms": 1795771221000, "symbol": "INIT", "side": "LONG", "month": "2026-11", "posted": true, "risk_pct": 5.882, "status": "closed", "tp1_r": -1.017, "scale_r": -1.017, "hit": 0, "t": 1795773900000}
 {"id": 7969, "ch": "erfann_finance", "ms": 1795776414000, "symbol": "PORTAL", "side": "LONG", "month": "2026-11", "posted": true, "risk_pct": 7.732, "status": "unfilled"}
 {"id": 7971, "ch": "erfann_finance", "ms": 1795778828000, "symbol": "BULLA", "side": "LONG", "month": "2026-11", "posted": true, "risk_pct": 6.475, "status": "closed", "tp1_r": -1.0154444444444444, "scale_r": -1.0154444444444444, "hit": 0, "t": 1795784400000}
-{"id": 7974, "ch": "erfann_finance", "ms": 1795782407000, "symbol": "BCH", "side": "SHORT", "month": "2026-11", "posted": true, "risk_pct": 3.342, "status": "open"}
+{"id": 7974, "ch": "erfann_finance", "ms": 1795782407000, "symbol": "BCH", "side": "SHORT", "month": "2026-11", "posted": true, "risk_pct": 3.342, "status": "closed", "tp1_r": 0.2735614783226712, "scale_r": 0.4638007581141913, "hit": 4, "t": 1795891500000}
 {"id": 7983, "ch": "erfann_finance", "ms": 1795850670000, "symbol": "IDOL", "side": "LONG", "month": "2026-11", "posted": true, "risk_pct": 4.945, "status": "closed", "tp1_r": 0.979777777777774, "scale_r": 0.9427407407407385, "hit": 2, "t": 1795853700000}
 {"id": 7986, "ch": "erfann_finance", "ms": 1795854803000, "symbol": "TLM", "side": "LONG", "month": "2026-11", "posted": true, "risk_pct": 5.769, "status": "closed", "tp1_r": -1.0173333333333332, "scale_r": -1.0173333333333332, "hit": 0, "t": 1795861800000}
 {"id": 7987, "ch": "erfann_finance", "ms": 1795858760000, "symbol": "RIF", "side": "LONG", "month": "2026-11", "posted": true, "risk_pct": 4.348, "status": "bad"}
 {"id": 7988, "ch": "erfann_finance", "ms": 1795859092000, "symbol": "IDOL", "side": "LONG", "month": "2026-11", "posted": true, "risk_pct": 68.09, "status": "bad"}
 {"id": 7989, "ch": "erfann_finance", "ms": 1795859115000, "symbol": "IDOL", "side": "LONG", "month": "2026-11", "posted": true, "risk_pct": 6.03, "status": "closed", "tp1_r": -1.0165833333333334, "scale_r": -1.0165833333333334, "hit": 0, "t": 1795870200000}
 {"id": 7991, "ch": "erfann_finance", "ms": 1795859813000, "symbol": "EVAA", "side": "LONG", "month": "2026-11", "posted": true, "risk_pct": 6.977, "status": "closed", "tp1_r": -1.0143333333333333, "scale_r": -1.0143333333333333, "hit": 0, "t": 1795862400000}
-{"id": 7992, "ch": "erfann_finance", "ms": 1795862130000, "symbol": "WLD", "side": "SHORT", "month": "2026-11", "posted": true, "risk_pct": 3.987, "status": "open"}
+{"id": 7992, "ch": "erfann_finance", "ms": 1795862130000, "symbol": "WLD", "side": "SHORT", "month": "2026-11", "posted": true, "risk_pct": 3.987, "status": "closed", "tp1_r": 0.19596842105263393, "scale_r": 0.011757894736842453, "hit": 1, "t": 1795903200000}
