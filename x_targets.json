@@ -38,7 +38,8 @@
       "category": "news",
       "why": "Asia-hours news and exchange data; covers our quiet US-night window",
       "hours_utc": [
-        3
+        3,
+        5
       ],
       "verified": true
     },
@@ -138,7 +139,8 @@
         2,
         3
       ],
-      "verified": true
+      "verified": true,
+      "drop_reason": "2026-11-30 review: 3 replies, 2-4 views each (the floor every reply gets); no reach"
     },
     {
       "handle": "nansen_ai",
@@ -150,18 +152,6 @@
         15
       ],
       "verified": true
-    },
-    {
-      "handle": "whale_alert",
-      "category": "on-chain",
-      "why": "Huge reach; only reply when a transfer has a clear market angle (exchange inflow before a move)",
-      "hours_utc": [
-        6,
-        10,
-        11
-      ],
-      "verified": true,
-      "drop_reason": "2026-11-23 review: 3 replies, 3 views each (the floor every reply gets); no reach"
     },
     {
       "handle": "DefiLlama",
@@ -193,19 +183,6 @@
         2
       ],
       "verified": true
-    },
-    {
-      "handle": "DylanLeClair_",
-      "category": "on-chain",
-      "why": "BTC market structure + macro; good for derivatives counterpoints",
-      "hours_utc": [
-        14,
-        17,
-        20
-      ],
-      "verified": false,
-      "review_note": "2026-11-16: profile shows 'This account doesn't exist'",
-      "drop_reason": "2026-11-23 review: profile showed 'This account doesn't exist' (2026-11-16)"
     },
     {
       "handle": "coinglass_com",
@@ -368,7 +345,8 @@
         20
       ],
       "verified": false,
-      "review_note": "2026-11-16: profile shows 'This account doesn't exist'"
+      "review_note": "2026-11-16: profile shows 'This account doesn't exist'",
+      "drop_reason": "2026-11-30 review: profile showed 'This account doesn't exist' (2026-11-16)"
     },
     {
       "handle": "CredibleCrypto",

@@ -33,13 +33,13 @@ From 41 posts, 24 Oct – 6 Nov 2026: ~29 views each, 4 likes and 3 replies in t
 - Worst: posts that opened with our losses (13–25).
 - Takeaway: lead with the market or the lesson. Results stay honest, but the hook is the insight, not the score.
 
-Week 2026-W46 (review 2026-11-16): replies n=5, avg views 21.8 (median 3; one AltcoinSherpa reply at 95 made the average), 1 profile visit; own posts n=14, avg views 39.6, 0 profile visits. X shows no per-post "new follows", so follows = null throughout.
+Weeks W46-W47 (16-22 Nov): replies n=27, median views 4 (one AltcoinSherpa reply at 95), 1 profile visit in total; own posts fell from ~40 views (W46) to ~14 (W47) after the 18 Nov label. X shows no per-post "new follows", so follows = null throughout.
 
-Week 2026-W47 (review 2026-11-23; replies 16–18 Nov, then paused after the 18 Nov label; no answers):
-- Replies n=22: avg views 4.0 (median 4, range 3–6), profile visits 0.0, follows null (22/22). Follows per 1,000 views: n/a.
-- Own posts n=5 (originals; self-thread CTA excluded): avg views 13.8 (median 14), profile visits 0.0, follows null (5/5). The 16 Nov results pin 30, the 17 Nov SOL post 15, and 21–22 Nov only 5 each (after the label).
-- By category: macro-etf 6.0 (n=1), trading-education 4.4 (n=7), news 4.3 (n=7), on-chain 3.1 (n=7). Best category: none really; all sit at the 3–6 floor.
-- Takeaway: the old reply pattern stopped working before the label hit (3–6 views each, 0 visits), and own posts fell by two thirds after it. Zero profile visits all week. Judge the 28 Nov pattern against a median-views baseline of 4.
+Week 2026-W48 (review 2026-11-30; replies resumed 28 Nov on the new §9 pattern, only 1 active day):
+- Replies n=2: avg views 2.5 (WuBlockchain 2, rektcapital 3), profile visits 0, follows null (2/2). Answers n=1: 2 views, 0 visits.
+- Own posts n=4 (originals; self-thread CTAs excluded): avg views 11.3 (median 7.5; the 23 Nov weekly results got 23, the rest 7-8), profile visits 0, follows null (4/4). Follows per 1,000 views: n/a.
+- By category: trading-education 3.0 (n=1), news 2.0 (n=1). Best category: none; sample too small.
+- Takeaway: reach is still at or below the W47 floor (reply median 2.5 vs baseline 4; own posts ~7 outside the weekly-results post). Zero profile visits for the second week. Only 3 interactions since the pause ended, so the 12 Dec health check (§9) will rest mostly on next week.
 
 Update this section when a new review finds something.
 
