@@ -57,7 +57,7 @@ Update this section when a new review finds something.
 
 - The X bio link should be the tracked invite link `x-bio` (see `make_invite_link.py`), so joins from X can be counted; Instagram uses `ig-bio`.
 - The link never goes in the main post. CTA posts say "link in bio" and, straight after posting, get one **self-reply** with a short, true reason to join plus `t.me/KuoalaOfficial`. Vary the wording.
-- CTA posts: weekly/monthly reports, the Thursday channel invite, and about every other market pulse. Tips, questions and news takes have no CTA, because their job is replies.
+- CTA posts: weekly/monthly reports and the Thursday channel invite only (since 2026-12-06; market pulses no longer carry one). That keeps the link self-reply to about 2 a week, so a spam-labeled account doesn't post a promo link daily. Tips, questions, pulses and news takes have no CTA, because their job is replies.
 - Every image already carries the footer "Free signals on Telegram · link in bio", so image posts sell the channel quietly even without a CTA line.
 
 ## 5. Choosing the image (decide per post)
@@ -69,10 +69,10 @@ Pick whichever of the three serves *this* post best. There is no fixed type-to-i
 | **Chart card** — `python3 x_card.py <coingecko_id> "<true fact ≤60 chars>" x_card.png` | The post is about a price move, a level or a trend, and the chart itself is the proof. |
 | **Report card** — `python3 alt_breakout.py --export-report WEEKLY\|MONTHLY` → `report_card.png` | Weekly/monthly results. Always use it for reports. |
 | **AI image** — Gemini (§6) → `python3 x_card.py --brand <file> ai_card.png` | The idea is a story or a metaphor: news, a lesson, a question, the channel invite. Use it when a striking picture would make people stop and nothing in the data would. |
-| **No image** | The text is the punch: a one-line contrarian take, a quick poll-style question, or replying to a hot topic fast. Also the fallback whenever making the image fails. |
+| **No image** | Only the fallback when making the image fails. Since 2026-12-06 every post gets an image: 24 Nov-5 Dec, image posts averaged ~12 views and text-only posts ~7. |
 
 Rules:
-- Don't use the same image kind 3 posts in a row. Variety helps against the similarity spreading.
+- Every post carries an image (chart, report or AI). Don't use the same image kind 3 posts in a row. Variety helps against the similarity spreading.
 - Every image we make carries the Kuoala footer (logo, @KuoalaOfficial, Telegram CTA). The scripts add it automatically.
 - Image files (`x_card.png`, `report_card.png`, `ai_card.png`) are gitignored. Never commit them.
 
@@ -108,6 +108,8 @@ Never repeat a topic, opening line, coin or structure from our last 10 posts.
 ## 9. Replies (most of our activity; own posts are 1 a day per §7)
 
 Why: a small account gets found under big accounts' posts, not in its own feed. X's ranking (§1) rewards replies and above all conversations, so time goes into replies and into answering people.
+
+**Status (2026-12-06).** Automated target replies are paused again (task disabled by the owner's request to fix impressions). One week on the new pattern gave median reply views of 2.5 (n=5, 28 Nov-3 Dec), below the health-check line of 5, and own posts still get 5-15 views on ~450 followers versus ~29-40 before the label, so the 2026-11-18 label looks active. Rule: no automated replies until own posts are back to 20+ views for a full week; then the owner decides. Own posts continue (1 a day, image on every post, CTA only Mon/Thu).
 
 **Status (2026-11-21).** Paused until 2026-11-28 after X labeled the account on 2026-11-18 ("temporary label ... may impact its reach", for spam/"inauthentic behaviors"). Our replies were getting 3-5 views each, even before the label.
 
