@@ -109,17 +109,6 @@
       "verified": true
     },
     {
-      "handle": "lookonchain",
-      "category": "on-chain",
-      "why": "Whale-wallet moves; a reply with the price context of the move adds value",
-      "hours_utc": [
-        2,
-        3
-      ],
-      "verified": true,
-      "drop_reason": "2026-11-30 review: 3 replies, 2-4 views each (the floor every reply gets); no reach"
-    },
-    {
       "handle": "nansen_ai",
       "category": "on-chain",
       "why": "Smart-money flows and sector rotation data",
@@ -253,9 +242,7 @@
       "category": "macro-etf",
       "why": "Liquidity-driven macro theses; counterpoints and risk questions",
       "hours_utc": [
-        2,
-        6,
-        10
+        9
       ],
       "verified": true
     },
@@ -315,9 +302,11 @@
       "why": "Clear daily market breakdowns (EU hours); add funding/OI or a lesson",
       "hours_utc": [
         7,
+        8,
         14
       ],
-      "verified": true
+      "verified": true,
+      "drop_reason": "2026-12-07 review: 3 replies, 2-4 views each (the floor every reply gets); no reach"
     },
     {
       "handle": "AltcoinSherpa",

@@ -35,11 +35,13 @@ From 41 posts, 24 Oct – 6 Nov 2026: ~29 views each, 4 likes and 3 replies in t
 
 Weeks W46-W47 (16-22 Nov): replies n=27, median views 4 (one AltcoinSherpa reply at 95), 1 profile visit in total; own posts fell from ~40 views (W46) to ~14 (W47) after the 18 Nov label. X shows no per-post "new follows", so follows = null throughout.
 
-Week 2026-W48 (review 2026-11-30; replies resumed 28 Nov on the new §9 pattern, only 1 active day):
-- Replies n=2: avg views 2.5 (WuBlockchain 2, rektcapital 3), profile visits 0, follows null (2/2). Answers n=1: 2 views, 0 visits.
-- Own posts n=4 (originals; self-thread CTAs excluded): avg views 11.3 (median 7.5; the 23 Nov weekly results got 23, the rest 7-8), profile visits 0, follows null (4/4). Follows per 1,000 views: n/a.
-- By category: trading-education 3.0 (n=1), news 2.0 (n=1). Best category: none; sample too small.
-- Takeaway: reach is still at or below the W47 floor (reply median 2.5 vs baseline 4; own posts ~7 outside the weekly-results post). Zero profile visits for the second week. Only 3 interactions since the pause ended, so the 12 Dec health check (§9) will rest mostly on next week.
+Week 2026-W48 (28 Nov-29 Nov, first days of the new §9 pattern): replies n=2 avg 2.5 views, answer n=1 2 views; own posts n=4 avg 11.3 (weekly results 23, rest 7-8); 0 profile visits; follows null throughout.
+
+Week 2026-W49 (30 Nov-6 Dec, review 2026-12-07; replies paused again 6 Dec, last one 3 Dec):
+- Replies n=3: avg views 3.0 (median 4; AltcoinSherpa 4, DaanCrypto 4, CryptoHayes 1), profile visits 0, follows null (3/3). No answers.
+- Own posts n=7 (originals; self-thread CTAs excluded): avg views 11.1 (median 11; range 5-21, weekly results 21 best, 6 Dec post only a day old at 5), profile visits 0, follows null (7/7). Follows per 1,000 views: n/a.
+- By category: trading-education 4.0 (n=2), macro-etf 1.0 (n=1). Best category: trading-education, on a tiny sample.
+- Takeaway: new-pattern reply median is 3 (n=5, 28 Nov-3 Dec), under the §9 health line of 5, and own posts never reached 20+ apart from the weekly results. Zero profile visits for the third week running. Reach is still capped; the pause stays until own posts hold 20+ for a week.
 
 Update this section when a new review finds something.
 
