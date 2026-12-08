@@ -1,61 +1,6 @@
 {
   "next_id": 487,
-  "open": [
-    {
-      "id": 482,
-      "symbol": "MSTRSTOCK/USDT:USDT",
-      "direction": "SHORT",
-      "entry": 78.0,
-      "stop": 82.47,
-      "target1": 73.53,
-      "target": 69.06,
-      "leverage": 2,
-      "paper": true,
-      "opened_at": "2026-11-25 03:15 UTC",
-      "opened_ms": 1795576551730,
-      "rsi": 35.0,
-      "adx": 29.3,
-      "sl_pct": 5.73,
-      "exchange": "mexc",
-      "is_meme": false
-    },
-    {
-      "id": 483,
-      "symbol": "CRCLSTOCK/USDT:USDT",
-      "direction": "SHORT",
-      "entry": 47.92,
-      "stop": 50.30392857142857,
-      "target1": 45.53607142857143,
-      "target": 43.152142857142856,
-      "leverage": 2,
-      "paper": true,
-      "opened_at": "2026-11-25 03:15 UTC",
-      "opened_ms": 1795576551731,
-      "rsi": 37.7,
-      "adx": 28.1,
-      "sl_pct": 4.97,
-      "exchange": "mexc",
-      "is_meme": false
-    },
-    {
-      "id": 485,
-      "symbol": "SPCXSTOCK/USDT:USDT",
-      "direction": "SHORT",
-      "entry": 126.46,
-      "stop": 130.8657142857143,
-      "target1": 122.0542857142857,
-      "target": 117.64857142857142,
-      "leverage": 3,
-      "paper": true,
-      "opened_at": "2026-11-25 03:15 UTC",
-      "opened_ms": 1795576551731,
-      "rsi": 40.2,
-      "adx": 31.4,
-      "sl_pct": 3.48,
-      "exchange": "mexc",
-      "is_meme": false
-    }
-  ],
+  "open": [],
   "stats": {
     "2026-06": {
       "tp": 4,
@@ -110,6 +55,15 @@
       "be": 12,
       "r_sum": -0.7,
       "r_count": 19
+    },
+    "2026-12": {
+      "tp": 1,
+      "sl": 0,
+      "tp1": 0,
+      "tp2": 1,
+      "be": 2,
+      "r_sum": 2.3,
+      "r_count": 3
     }
   }
 }
