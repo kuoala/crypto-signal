@@ -1,6 +1,25 @@
 {
-  "next_id": 487,
-  "open": [],
+  "next_id": 488,
+  "open": [
+    {
+      "id": 487,
+      "symbol": "SKHYSTOCK/USDT:USDT",
+      "direction": "SHORT",
+      "entry": 126.65,
+      "stop": 131.585,
+      "target1": 121.715,
+      "target": 116.78,
+      "leverage": 3,
+      "paper": true,
+      "opened_at": "2026-12-09 08:39 UTC",
+      "opened_ms": 1796805588655,
+      "rsi": 36.6,
+      "adx": 24.6,
+      "sl_pct": 3.9,
+      "exchange": "mexc",
+      "is_meme": false
+    }
+  ],
   "stats": {
     "2026-06": {
       "tp": 4,
