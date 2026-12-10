@@ -1,4 +1,4 @@
-# Paper report — generated 2026-12-09 21:33 UTC
+# Paper report — generated 2026-12-10 11:25 UTC
 
 R = profit / initial risk. Not posted to the channel.
 
