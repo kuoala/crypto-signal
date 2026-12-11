@@ -456,21 +456,21 @@
 {"trader": "0x215d41b79d0aa6a8cf5f25377a88b612746af80a", "coin": "BTC", "side": -1, "entry": 47575.5, "ts": 1796662591704, "notional": 1767960, "exit": 47414.5, "ret": 0.00238}
 {"trader": "0x215d41b79d0aa6a8cf5f25377a88b612746af80a", "coin": "XRP", "side": -1, "entry": 0.788405, "ts": 1796662591704, "notional": 841868, "exit": 0.791215, "ret": -0.00456}
 {"trader": "0x9c16bc8f1104e4d2f72267eb981fa12de7cc4a6f", "coin": "ETH", "side": 1, "entry": 1450.85, "ts": 1796662591704, "notional": 1169008, "exit": 1467.95, "ret": 0.01079}
-{"trader": "0xfeec88b13fc0be31695069f02bac18538a154e9c", "coin": "SOL", "side": -1, "entry": 59.143, "ts": 1796747969819, "notional": 35000}
+{"trader": "0xfeec88b13fc0be31695069f02bac18538a154e9c", "coin": "SOL", "side": -1, "entry": 59.143, "ts": 1796747969819, "notional": 35000, "exit": 56.8385, "ret": 0.03796}
 {"trader": "0xb6ca5d1ed0ca4bf8444c9dee2d068a9f4c5e2e92", "coin": "HYPE", "side": 1, "entry": 58.2715, "ts": 1796747969819, "notional": 1307548, "exit": 63.3835, "ret": 0.08673}
-{"trader": "0xbbcb0c0aef0b28125af2f719f81d6a5b76f56f30", "coin": "HYPE", "side": -1, "entry": 58.2715, "ts": 1796747969819, "notional": 574620}
-{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "ZRO", "side": 1, "entry": 0.64561, "ts": 1796747969819, "notional": 14950}
-{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "DOGE", "side": 1, "entry": 0.048149, "ts": 1796747969819, "notional": 29990}
-{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "DOT", "side": 1, "entry": 0.52601, "ts": 1796747969819, "notional": 14966}
-{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "PENDLE", "side": 1, "entry": 0.934115, "ts": 1796747969819, "notional": 15010}
-{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "ATOM", "side": 1, "entry": 1.0132, "ts": 1796747969819, "notional": 9989}
-{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "PENGU", "side": 1, "entry": 0.003334, "ts": 1796747969819, "notional": 19977}
-{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "ADA", "side": 1, "entry": 0.128795, "ts": 1796747969819, "notional": 24997}
-{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "XRP", "side": 1, "entry": 0.787395, "ts": 1796747969819, "notional": 24994}
-{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "kPEPE", "side": 1, "entry": 0.003722, "ts": 1796747969819, "notional": 29976}
-{"trader": "0x215d41b79d0aa6a8cf5f25377a88b612746af80a", "coin": "PUMP", "side": -1, "entry": 0.00236, "ts": 1796747969819, "notional": 240505}
+{"trader": "0xbbcb0c0aef0b28125af2f719f81d6a5b76f56f30", "coin": "HYPE", "side": -1, "entry": 58.2715, "ts": 1796747969819, "notional": 574620, "exit": 59.4745, "ret": -0.02164}
+{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "ZRO", "side": 1, "entry": 0.64561, "ts": 1796747969819, "notional": 14950, "exit": 0.64947, "ret": 0.00498}
+{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "DOGE", "side": 1, "entry": 0.048149, "ts": 1796747969819, "notional": 29990, "exit": 0.047162, "ret": -0.0215}
+{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "DOT", "side": 1, "entry": 0.52601, "ts": 1796747969819, "notional": 14966, "exit": 0.54101, "ret": 0.02752}
+{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "PENDLE", "side": 1, "entry": 0.934115, "ts": 1796747969819, "notional": 15010, "exit": 0.931785, "ret": -0.00349}
+{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "ATOM", "side": 1, "entry": 1.0132, "ts": 1796747969819, "notional": 9989, "exit": 1.0045, "ret": -0.00959}
+{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "PENGU", "side": 1, "entry": 0.003334, "ts": 1796747969819, "notional": 19977, "exit": 0.003261, "ret": -0.0229}
+{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "ADA", "side": 1, "entry": 0.128795, "ts": 1796747969819, "notional": 24997, "exit": 0.125235, "ret": -0.02864}
+{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "XRP", "side": 1, "entry": 0.787395, "ts": 1796747969819, "notional": 24994, "exit": 0.772325, "ret": -0.02014}
+{"trader": "0xe676708ea7611c93ee106b1d7a2c6f721fc10c18", "coin": "kPEPE", "side": 1, "entry": 0.003722, "ts": 1796747969819, "notional": 29976, "exit": 0.003589, "ret": -0.03673}
+{"trader": "0x215d41b79d0aa6a8cf5f25377a88b612746af80a", "coin": "PUMP", "side": -1, "entry": 0.00236, "ts": 1796747969819, "notional": 240505, "exit": 0.002344, "ret": 0.00578}
 {"trader": "0x8f8d2d2565bfb10608a7ce64b48e2aea7875a344", "coin": "BTC", "side": -1, "entry": 46469.5, "ts": 1796747969819, "notional": 355926, "exit": 47414.5, "ret": -0.02134}
-{"trader": "0x00532b2e10626ed952d6664b9c6848646b227b57", "coin": "LIT", "side": -1, "entry": 1.80665, "ts": 1796747969819, "notional": 44146}
+{"trader": "0x00532b2e10626ed952d6664b9c6848646b227b57", "coin": "LIT", "side": -1, "entry": 1.80665, "ts": 1796747969819, "notional": 44146, "exit": 1.8686, "ret": -0.03529}
 {"trader": "0xe8e840d49202ca67b74fa41e33011be4f1c23fbd", "coin": "HYPE", "side": 1, "entry": 63.3835, "ts": 1796842563068, "notional": 8393, "exit": 60.7265, "ret": -0.04292}
 {"trader": "0x65d0ab18172c32e37cd7f39d1ad3f9c5de8bdfb0", "coin": "ENA", "side": 1, "entry": 0.10037, "ts": 1796842563068, "notional": 36474}
 {"trader": "0xf83858e57d9f804f5ca1603bce82558119aeac7b", "coin": "BTC", "side": -1, "entry": 50937.5, "ts": 1796842563068, "notional": 50116, "exit": 47414.5, "ret": 0.06816}
@@ -482,3 +482,15 @@
 {"trader": "0xf83858e57d9f804f5ca1603bce82558119aeac7b", "coin": "BTC", "side": 1, "entry": 47414.5, "ts": 1796935819218, "notional": 47170}
 {"trader": "0xed7c45acfd7d2d3b21f3039d86e1da540596d23a", "coin": "HYPE", "side": 1, "entry": 60.7265, "ts": 1796935819218, "notional": 28308}
 {"trader": "0x52f2540578e878e39b37f1915056bc13ecb7923f", "coin": "HYPE", "side": 1, "entry": 60.7265, "ts": 1796935819218, "notional": 125575}
+{"trader": "0xb6ca5d1ed0ca4bf8444c9dee2d068a9f4c5e2e92", "coin": "HYPE", "side": 1, "entry": 59.4745, "ts": 1797026139434, "notional": 1423247}
+{"trader": "0x668cec05549105e5b05bcc779a43186735d7ea2e", "coin": "BTC", "side": 1, "entry": 46732.5, "ts": 1797026139434, "notional": 348552}
+{"trader": "0xe8e840d49202ca67b74fa41e33011be4f1c23fbd", "coin": "HYPE", "side": 1, "entry": 59.4745, "ts": 1797026139434, "notional": 8978}
+{"trader": "0xbbcb0c0aef0b28125af2f719f81d6a5b76f56f30", "coin": "ZEC", "side": -1, "entry": 717.005, "ts": 1797026139434, "notional": 210726}
+{"trader": "0xf83858e57d9f804f5ca1603bce82558119aeac7b", "coin": "VVV", "side": -1, "entry": 21.8475, "ts": 1797026139434, "notional": 9988}
+{"trader": "0xb4bfb5f79bf6109ef70edb4c8c1b7c809155629b", "coin": "ZEC", "side": -1, "entry": 717.005, "ts": 1797026139434, "notional": 583712}
+{"trader": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c", "coin": "BTC", "side": -1, "entry": 46732.5, "ts": 1797026139434, "notional": 141409}
+{"trader": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c", "coin": "SOL", "side": -1, "entry": 56.8385, "ts": 1797026139434, "notional": 34706}
+{"trader": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c", "coin": "ETH", "side": -1, "entry": 1443.35, "ts": 1797026139434, "notional": 72258}
+{"trader": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c", "coin": "HYPE", "side": -1, "entry": 59.4745, "ts": 1797026139434, "notional": 47431}
+{"trader": "0x52f2540578e878e39b37f1915056bc13ecb7923f", "coin": "BTC", "side": -1, "entry": 46732.5, "ts": 1797026139434, "notional": 93876}
+{"trader": "0x8f8d2d2565bfb10608a7ce64b48e2aea7875a344", "coin": "BTC", "side": -1, "entry": 46732.5, "ts": 1797026139434, "notional": 351686}
