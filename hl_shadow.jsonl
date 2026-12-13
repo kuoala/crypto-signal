@@ -480,17 +480,23 @@
 {"trader": "0x3f3192097db8fc6043e459db7926a4d8a26c155b", "coin": "HYPE", "side": 1, "entry": 60.7265, "ts": 1796935819218, "notional": 61328}
 {"trader": "0xcb15941180ed7cff8b3547117eca6b78cbdeaf9c", "coin": "BTC", "side": 1, "entry": 47414.5, "ts": 1796935819218, "notional": 504869}
 {"trader": "0xf83858e57d9f804f5ca1603bce82558119aeac7b", "coin": "BTC", "side": 1, "entry": 47414.5, "ts": 1796935819218, "notional": 47170}
-{"trader": "0xed7c45acfd7d2d3b21f3039d86e1da540596d23a", "coin": "HYPE", "side": 1, "entry": 60.7265, "ts": 1796935819218, "notional": 28308}
+{"trader": "0xed7c45acfd7d2d3b21f3039d86e1da540596d23a", "coin": "HYPE", "side": 1, "entry": 60.7265, "ts": 1796935819218, "notional": 28308, "exit": 61.5685, "ret": 0.01287}
 {"trader": "0x52f2540578e878e39b37f1915056bc13ecb7923f", "coin": "HYPE", "side": 1, "entry": 60.7265, "ts": 1796935819218, "notional": 125575}
 {"trader": "0xb6ca5d1ed0ca4bf8444c9dee2d068a9f4c5e2e92", "coin": "HYPE", "side": 1, "entry": 59.4745, "ts": 1797026139434, "notional": 1423247, "exit": 59.3735, "ret": -0.0027}
 {"trader": "0x668cec05549105e5b05bcc779a43186735d7ea2e", "coin": "BTC", "side": 1, "entry": 46732.5, "ts": 1797026139434, "notional": 348552}
-{"trader": "0xe8e840d49202ca67b74fa41e33011be4f1c23fbd", "coin": "HYPE", "side": 1, "entry": 59.4745, "ts": 1797026139434, "notional": 8978}
+{"trader": "0xe8e840d49202ca67b74fa41e33011be4f1c23fbd", "coin": "HYPE", "side": 1, "entry": 59.4745, "ts": 1797026139434, "notional": 8978, "exit": 61.5685, "ret": 0.03421}
 {"trader": "0xbbcb0c0aef0b28125af2f719f81d6a5b76f56f30", "coin": "ZEC", "side": -1, "entry": 717.005, "ts": 1797026139434, "notional": 210726}
 {"trader": "0xf83858e57d9f804f5ca1603bce82558119aeac7b", "coin": "VVV", "side": -1, "entry": 21.8475, "ts": 1797026139434, "notional": 9988}
 {"trader": "0xb4bfb5f79bf6109ef70edb4c8c1b7c809155629b", "coin": "ZEC", "side": -1, "entry": 717.005, "ts": 1797026139434, "notional": 583712}
-{"trader": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c", "coin": "BTC", "side": -1, "entry": 46732.5, "ts": 1797026139434, "notional": 141409}
+{"trader": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c", "coin": "BTC", "side": -1, "entry": 46732.5, "ts": 1797026139434, "notional": 141409, "exit": 47945.5, "ret": -0.02696}
 {"trader": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c", "coin": "SOL", "side": -1, "entry": 56.8385, "ts": 1797026139434, "notional": 34706, "exit": 57.4375, "ret": -0.01154}
 {"trader": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c", "coin": "ETH", "side": -1, "entry": 1443.35, "ts": 1797026139434, "notional": 72258, "exit": 1461.45, "ret": -0.01354}
-{"trader": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c", "coin": "HYPE", "side": -1, "entry": 59.4745, "ts": 1797026139434, "notional": 47431}
+{"trader": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c", "coin": "HYPE", "side": -1, "entry": 59.4745, "ts": 1797026139434, "notional": 47431, "exit": 61.5685, "ret": -0.03621}
 {"trader": "0x52f2540578e878e39b37f1915056bc13ecb7923f", "coin": "BTC", "side": -1, "entry": 46732.5, "ts": 1797026139434, "notional": 93876}
 {"trader": "0x8f8d2d2565bfb10608a7ce64b48e2aea7875a344", "coin": "BTC", "side": -1, "entry": 46732.5, "ts": 1797026139434, "notional": 351686}
+{"trader": "0xc35bf47aca839e371eb70fc5d16a5b747ad4d8dd", "coin": "HYPE", "side": 1, "entry": 61.5685, "ts": 1797191626712, "notional": 17505}
+{"trader": "0xe8e840d49202ca67b74fa41e33011be4f1c23fbd", "coin": "NEAR", "side": 1, "entry": 2.52135, "ts": 1797191626712, "notional": 7265}
+{"trader": "0x939f95036d2e7b6d7419ec072bf9d967352204d2", "coin": "UNI", "side": 1, "entry": 3.98325, "ts": 1797191626712, "notional": 413218}
+{"trader": "0x939f95036d2e7b6d7419ec072bf9d967352204d2", "coin": "DOGE", "side": -1, "entry": 0.048044, "ts": 1797191626712, "notional": 402056}
+{"trader": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c", "coin": "BTC", "side": 1, "entry": 47945.5, "ts": 1797191626712, "notional": 46653}
+{"trader": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c", "coin": "ETH", "side": 1, "entry": 1476.95, "ts": 1797191626712, "notional": 117472}
