@@ -297,18 +297,6 @@
       "verified": true
     },
     {
-      "handle": "DaanCrypto",
-      "category": "trading-education",
-      "why": "Clear daily market breakdowns (EU hours); add funding/OI or a lesson",
-      "hours_utc": [
-        7,
-        8,
-        14
-      ],
-      "verified": true,
-      "drop_reason": "2026-12-07 review: 3 replies, 2-4 views each (the floor every reply gets); no reach"
-    },
-    {
       "handle": "AltcoinSherpa",
       "category": "trading-education",
       "why": "Altcoin TA and trading psychology; lessons and counterpoints fit",

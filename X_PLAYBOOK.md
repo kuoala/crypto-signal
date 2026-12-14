@@ -35,13 +35,12 @@ From 41 posts, 24 Oct – 6 Nov 2026: ~29 views each, 4 likes and 3 replies in t
 
 Weeks W46-W47 (16-22 Nov): replies n=27, median views 4 (one AltcoinSherpa reply at 95), 1 profile visit in total; own posts fell from ~40 views (W46) to ~14 (W47) after the 18 Nov label. X shows no per-post "new follows", so follows = null throughout.
 
-Week 2026-W48 (28 Nov-29 Nov, first days of the new §9 pattern): replies n=2 avg 2.5 views, answer n=1 2 views; own posts n=4 avg 11.3 (weekly results 23, rest 7-8); 0 profile visits; follows null throughout.
+Weeks W48-W49 (28 Nov-6 Dec, new §9 pattern; replies paused again 6 Dec): replies n=5 median 3-4 views (AltcoinSherpa/DaanCrypto 4, CryptoHayes 1), answer n=1 at 2; own posts n=11 avg ~11 (weekly results 21-23 best, rest 5-13); 0 profile visits; follows null throughout.
 
-Week 2026-W49 (30 Nov-6 Dec, review 2026-12-07; replies paused again 6 Dec, last one 3 Dec):
-- Replies n=3: avg views 3.0 (median 4; AltcoinSherpa 4, DaanCrypto 4, CryptoHayes 1), profile visits 0, follows null (3/3). No answers.
-- Own posts n=7 (originals; self-thread CTAs excluded): avg views 11.1 (median 11; range 5-21, weekly results 21 best, 6 Dec post only a day old at 5), profile visits 0, follows null (7/7). Follows per 1,000 views: n/a.
-- By category: trading-education 4.0 (n=2), macro-etf 1.0 (n=1). Best category: trading-education, on a tiny sample.
-- Takeaway: new-pattern reply median is 3 (n=5, 28 Nov-3 Dec), under the §9 health line of 5, and own posts never reached 20+ apart from the weekly results. Zero profile visits for the third week running. Reach is still capped; the pause stays until own posts hold 20+ for a week.
+Week 2026-W50 (7-13 Dec, review 2026-12-14; no replies or answers, pause held all week):
+- Replies n=0. Own posts n=6 (originals; self-thread CTAs excluded; no post on 13 Dec): avg views 6.3 (median 5.5, range 4-9; weekly results 9 and the 12 Dec F&G poll 9 best, Ledger news 4 worst), profile visits 0 (6/6), follows null (6/6). Follows per 1,000 views: n/a.
+- By category: weekly-results 9, market-data 7.5 (n=2), education 5, cta 5, news 4. Best category: weekly results / market data, on n=1-2.
+- Takeaway: own-post reach fell again, from ~11 (W49) to ~6, on 448 followers, with zero profile visits for the fourth week running. With no replies going out, the drop isn't from reply behaviour: the 18 Nov label still caps reach. Pause stays (own posts are far from 20+).
 
 Update this section when a new review finds something.
 
