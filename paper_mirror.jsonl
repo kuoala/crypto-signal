@@ -287,6 +287,7 @@
 {"id": 89054, "ch": "crypto_musk1", "ms": 1797292285000, "symbol": "ZEN", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 4.886, "status": "open"}
 {"id": 89079, "ch": "crypto_musk1", "ms": 1797334164000, "symbol": "XTZ", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 4.874, "status": "open"}
 {"id": 89080, "ch": "crypto_musk1", "ms": 1797334404000, "symbol": "ALGO", "side": "SHORT", "month": "2026-12", "posted": true, "risk_pct": 4.729, "status": "open"}
+{"id": 89106, "ch": "crypto_musk1", "ms": 1797380183000, "symbol": "VET", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 4.882, "status": "open"}
 {"id": 6500, "ms": 1788865090000, "symbol": "LTC", "side": "LONG", "month": "2026-09", "status": "closed", "tp1_r": -1.0265061124694377, "scale_r": -1.0265061124694377, "hit": 0, "ch": "erfann_finance"}
 {"id": 6505, "ms": 1789109078000, "symbol": "ATOM", "side": "SHORT", "month": "2026-09", "status": "unfilled", "ch": "erfann_finance"}
 {"id": 6519, "ms": 1789889856000, "symbol": "CELR", "side": "LONG", "month": "2026-09", "status": "closed", "tp1_r": 1.0278444444444428, "scale_r": 1.0352518518518519, "hit": 2, "ch": "erfann_finance"}
@@ -751,4 +752,4 @@
 {"id": 8331, "ch": "erfann_finance", "ms": 1797299407000, "symbol": "O", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 5.66, "status": "closed", "tp1_r": 0.9823333333333334, "scale_r": 0.31566666666666665, "hit": 1, "t": 1797306900000}
 {"id": 8338, "ch": "erfann_finance", "ms": 1797321604000, "symbol": "ICNT", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 5.143, "status": "closed", "tp1_r": 1.113888888888889, "scale_r": 0.35833333333333334, "hit": 1, "t": 1797341700000}
 {"id": 8340, "ch": "erfann_finance", "ms": 1797325339000, "symbol": "BNB", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 3.245, "status": "open"}
-{"id": 8346, "ch": "erfann_finance", "ms": 1797343964000, "symbol": "SOL", "side": "SHORT", "month": "2026-12", "posted": true, "risk_pct": 3.535, "status": "open"}
+{"id": 8346, "ch": "erfann_finance", "ms": 1797343964000, "symbol": "SOL", "side": "SHORT", "month": "2026-12", "posted": true, "risk_pct": 3.535, "status": "closed", "tp1_r": 0.24948989898989707, "scale_r": 0.1097592592592585, "hit": 2, "t": 1797357900000}
