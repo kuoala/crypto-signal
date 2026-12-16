@@ -1,5 +1,5 @@
 {
-  "next_id": 488,
+  "next_id": 489,
   "open": [
     {
       "id": 487,
@@ -17,6 +17,24 @@
       "adx": 24.6,
       "sl_pct": 3.9,
       "exchange": "mexc",
+      "is_meme": false
+    },
+    {
+      "id": 488,
+      "symbol": "NEAR/USDT:USDT",
+      "direction": "SHORT",
+      "entry": 2.193,
+      "stop": 2.3261785714285717,
+      "target1": 2.0598214285714285,
+      "target": 1.926642857142857,
+      "leverage": 2,
+      "paper": true,
+      "opened_at": "2026-12-16 20:36 UTC",
+      "opened_ms": 1797453415621,
+      "rsi": 28.0,
+      "adx": 43.3,
+      "sl_pct": 6.07,
+      "exchange": "binanceusdm",
       "is_meme": false
     }
   ],
