@@ -1,25 +1,6 @@
 {
   "next_id": 489,
-  "open": [
-    {
-      "id": 488,
-      "symbol": "NEAR/USDT:USDT",
-      "direction": "SHORT",
-      "entry": 2.193,
-      "stop": 2.3261785714285717,
-      "target1": 2.0598214285714285,
-      "target": 1.926642857142857,
-      "leverage": 2,
-      "paper": true,
-      "opened_at": "2026-12-16 20:36 UTC",
-      "opened_ms": 1797453415621,
-      "rsi": 28.0,
-      "adx": 43.3,
-      "sl_pct": 6.07,
-      "exchange": "binanceusdm",
-      "is_meme": false
-    }
-  ],
+  "open": [],
   "stats": {
     "2026-06": {
       "tp": 4,
@@ -77,12 +58,12 @@
     },
     "2026-12": {
       "tp": 1,
-      "sl": 1,
+      "sl": 2,
       "tp1": 0,
       "tp2": 1,
       "be": 2,
-      "r_sum": 1.2999999999999998,
-      "r_count": 4
+      "r_sum": 0.2999999999999998,
+      "r_count": 5
     }
   }
 }
