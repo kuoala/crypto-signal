@@ -117,7 +117,7 @@
 {"id": 41448, "ch": "binance_360_spot", "ms": 1797319581000, "symbol": "BNB", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 5.584, "status": "closed", "tp1_r": 0.34480849744146314, "scale_r": 1.0231479471408136, "hit": 3, "timeout": true, "t": 1797949800000}
 {"id": 41451, "ch": "binance_360_spot", "ms": 1797347840000, "symbol": "DOGE", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 5.583, "status": "closed", "tp1_r": 0.34487804878048817, "scale_r": 0.05464640274543455, "hit": 1, "t": 1797404700000}
 {"id": 41457, "ch": "binance_360_spot", "ms": 1797405078000, "symbol": "NEAR", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 5.583, "status": "closed", "tp1_r": -1.017911105815062, "scale_r": -1.017911105815062, "hit": 0, "t": 1797438900000}
-{"id": 41464, "ch": "binance_360_spot", "ms": 1797504315000, "symbol": "TRX", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 5.584, "status": "open"}
+{"id": 41464, "ch": "binance_360_spot", "ms": 1797504315000, "symbol": "TRX", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 5.584, "status": "closed", "tp1_r": 0.34455420582168395, "scale_r": 0.6510274712681349, "hit": 1, "timeout": true, "t": 1798121700000}
 {"id": 41468, "ch": "binance_360_spot", "ms": 1797549493000, "symbol": "BCH", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 5.582, "status": "closed", "tp1_r": 0.3448421912838948, "scale_r": 0.05463759305581826, "hit": 1, "t": 1797805800000}
 {"id": 41472, "ch": "binance_360_spot", "ms": 1797595179000, "symbol": "RSR", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 5.575, "status": "closed", "tp1_r": 0.33017588860388253, "scale_r": 0.23123854891901752, "hit": 2, "t": 1797775200000}
 {"id": 41478, "ch": "binance_360_spot", "ms": 1797683468000, "symbol": "NEAR", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 5.583, "status": "closed", "tp1_r": 0.3445927498862432, "scale_r": 0.054588199605642415, "hit": 1, "t": 1797698700000}
@@ -325,10 +325,12 @@
 {"id": 89350, "ch": "crypto_musk1", "ms": 1797931383000, "symbol": "ALGO", "side": "SHORT", "month": "2026-12", "posted": true, "risk_pct": 4.729, "status": "closed", "tp1_r": 0.41335446419397665, "scale_r": 0.08747857803349368, "hit": 1, "t": 1797939000000}
 {"id": 89353, "ch": "crypto_musk1", "ms": 1797945783000, "symbol": "ENJ", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 4.92, "status": "open"}
 {"id": 89358, "ch": "crypto_musk1", "ms": 1797955264000, "symbol": "DOT", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 4.873, "status": "closed", "tp1_r": 0.41160874227950317, "scale_r": 1.0644198955375002, "hit": 4, "t": 1797975900000}
-{"id": 89371, "ch": "crypto_musk1", "ms": 1798012380000, "symbol": "KAVA", "side": "SHORT", "month": "2026-12", "posted": true, "risk_pct": 4.728, "status": "open"}
-{"id": 89373, "ch": "crypto_musk1", "ms": 1798022040000, "symbol": "NEO", "side": "SHORT", "month": "2026-12", "posted": true, "risk_pct": 4.739, "status": "open"}
+{"id": 89371, "ch": "crypto_musk1", "ms": 1798012380000, "symbol": "KAVA", "side": "SHORT", "month": "2026-12", "posted": true, "risk_pct": 4.728, "status": "closed", "tp1_r": 0.4132398190045247, "scale_r": 0.08744796380090494, "hit": 1, "t": 1798087800000}
+{"id": 89373, "ch": "crypto_musk1", "ms": 1798022040000, "symbol": "NEO", "side": "SHORT", "month": "2026-12", "posted": true, "risk_pct": 4.739, "status": "closed", "tp1_r": 0.42007352941176607, "scale_r": 0.08919117647058854, "hit": 1, "t": 1798091400000}
 {"id": 89376, "ch": "crypto_musk1", "ms": 1798036021000, "symbol": "RUNE", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 4.882, "status": "open"}
 {"id": 89381, "ch": "crypto_musk1", "ms": 1798051740000, "symbol": "XMR", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 4.873, "status": "bad"}
+{"id": 89388, "ch": "crypto_musk1", "ms": 1798098897000, "symbol": "KSM", "side": "SHORT", "month": "2026-12", "posted": true, "risk_pct": 4.704, "status": "open"}
+{"id": 89393, "ch": "crypto_musk1", "ms": 1798117317000, "symbol": "ZIL", "side": "SHORT", "month": "2026-12", "posted": true, "risk_pct": 4.73, "status": "closed", "tp1_r": 0.41318533440773597, "scale_r": 1.0731369863013718, "hit": 4, "t": 1798120800000}
 {"id": 6500, "ms": 1788865090000, "symbol": "LTC", "side": "LONG", "month": "2026-09", "status": "closed", "tp1_r": -1.0265061124694377, "scale_r": -1.0265061124694377, "hit": 0, "ch": "erfann_finance"}
 {"id": 6505, "ms": 1789109078000, "symbol": "ATOM", "side": "SHORT", "month": "2026-09", "status": "unfilled", "ch": "erfann_finance"}
 {"id": 6519, "ms": 1789889856000, "symbol": "CELR", "side": "LONG", "month": "2026-09", "status": "closed", "tp1_r": 1.0278444444444428, "scale_r": 1.0352518518518519, "hit": 2, "ch": "erfann_finance"}
@@ -836,3 +838,6 @@
 {"id": 8508, "ch": "erfann_finance", "ms": 1798014996000, "symbol": "KOMA", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 4.11, "status": "unfilled"}
 {"id": 8511, "ch": "erfann_finance", "ms": 1798020439000, "symbol": "AGT", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 4.178, "status": "closed", "tp1_r": 1.0427333333333306, "scale_r": 0.3316222222222214, "hit": 1, "t": 1798038000000}
 {"id": 8512, "ch": "erfann_finance", "ms": 1798029671000, "symbol": "NEAR", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 3.046, "status": "closed", "tp1_r": -1.0328345864661654, "scale_r": -1.0328345864661654, "hit": 0, "t": 1798038900000}
+{"id": 8519, "ch": "erfann_finance", "ms": 1798093728000, "symbol": "ZIL", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 5.505, "status": "closed", "tp1_r": 0.9818333333333333, "scale_r": 2.092944444444445, "hit": 3, "t": 1798110900000}
+{"id": 8525, "ch": "erfann_finance", "ms": 1798105242000, "symbol": "FIL", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 2.729, "status": "bad"}
+{"id": 8527, "ch": "erfann_finance", "ms": 1798116128000, "symbol": "BNB", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 3.218, "status": "open"}
