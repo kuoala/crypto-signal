@@ -28,3 +28,6 @@
 ## 2026-12-21
 @Signals_Trader_Trading: 45 signals parsed, 41 gradable (4 not on MEXC / still open)
   TP1-before-SL win rate 78%   avg R at TP1-or-SL +25.92
+## 2026-12-28
+@Signals_Trader_Trading: 47 signals parsed, 40 gradable (7 not on MEXC / still open)
+  TP1-before-SL win rate 78%   avg R at TP1-or-SL +26.55
