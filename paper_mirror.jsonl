@@ -368,13 +368,14 @@
 {"id": 89544, "ch": "crypto_musk1", "ms": 1798609180000, "symbol": "AAVE", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 4.873, "status": "closed", "tp1_r": 0.4116956026429727, "scale_r": 1.064463886990204, "hit": 4, "t": 1798676700000}
 {"id": 89551, "ch": "crypto_musk1", "ms": 1798637559000, "symbol": "KAVA", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 4.872, "status": "closed", "tp1_r": 0.4116305882352942, "scale_r": 0.08751294117647059, "hit": 1, "t": 1798654200000}
 {"id": 89557, "ch": "crypto_musk1", "ms": 1798676017000, "symbol": "ZIL", "side": "SHORT", "month": "2026-12", "posted": true, "risk_pct": 4.73, "status": "closed", "tp1_r": 0.4137729566094846, "scale_r": 1.0737124117053474, "hit": 4, "t": 1798819200000}
-{"id": 89558, "ch": "crypto_musk1", "ms": 1798681597000, "symbol": "ETH", "side": "SHORT", "month": "2026-12", "posted": true, "risk_pct": 4.729, "status": "open"}
+{"id": 89558, "ch": "crypto_musk1", "ms": 1798681597000, "symbol": "ETH", "side": "SHORT", "month": "2026-12", "posted": true, "risk_pct": 4.729, "status": "closed", "tp1_r": 0.4134644085063008, "scale_r": 1.073116770660889, "hit": 4, "t": 1798867500000}
 {"id": 89562, "ch": "crypto_musk1", "ms": 1798700496000, "symbol": "EGLD", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 4.907, "status": "closed", "tp1_r": 0.4081932773109265, "scale_r": 0.08676470588235344, "hit": 1, "t": 1798731600000}
 {"id": 89568, "ch": "crypto_musk1", "ms": 1798723595000, "symbol": "ZIL", "side": "LONG", "month": "2026-12", "posted": true, "risk_pct": 4.877, "status": "closed", "tp1_r": -1.020505595116989, "scale_r": -1.020505595116989, "hit": 0, "t": 1798819200000}
 {"id": 89575, "ch": "crypto_musk1", "ms": 1798787374000, "symbol": "IOST", "side": "SHORT", "month": "2027-01", "posted": true, "risk_pct": 4.729, "status": "closed", "tp1_r": 0.4134106145251369, "scale_r": 1.073227055067834, "hit": 4, "t": 1798858200000}
 {"id": 89579, "ch": "crypto_musk1", "ms": 1798802493000, "symbol": "ADA", "side": "SHORT", "month": "2027-01", "posted": true, "risk_pct": 4.724, "status": "closed", "tp1_r": 0.4145618431689579, "scale_r": 0.0877631366208571, "hit": 1, "t": 1798812000000}
 {"id": 89581, "ch": "crypto_musk1", "ms": 1798817432000, "symbol": "TRX", "side": "LONG", "month": "2027-01", "posted": true, "risk_pct": 4.876, "status": "open"}
 {"id": 89588, "ch": "crypto_musk1", "ms": 1798835491000, "symbol": "QTUM", "side": "LONG", "month": "2027-01", "posted": true, "risk_pct": 4.873, "status": "open"}
+{"id": 89597, "ch": "crypto_musk1", "ms": 1798890450000, "symbol": "ALGO", "side": "SHORT", "month": "2027-01", "posted": true, "risk_pct": 4.729, "status": "open"}
 {"id": 6500, "ms": 1788865090000, "symbol": "LTC", "side": "LONG", "month": "2026-09", "status": "closed", "tp1_r": -1.0265061124694377, "scale_r": -1.0265061124694377, "hit": 0, "ch": "erfann_finance"}
 {"id": 6505, "ms": 1789109078000, "symbol": "ATOM", "side": "SHORT", "month": "2026-09", "status": "unfilled", "ch": "erfann_finance"}
 {"id": 6519, "ms": 1789889856000, "symbol": "CELR", "side": "LONG", "month": "2026-09", "status": "closed", "tp1_r": 1.0278444444444428, "scale_r": 1.0352518518518519, "hit": 2, "ch": "erfann_finance"}
@@ -925,3 +926,9 @@
 {"id": 8681, "ch": "erfann_finance", "ms": 1798796751000, "symbol": "MAGMA", "side": "LONG", "month": "2027-01", "posted": true, "risk_pct": 10.345, "status": "open"}
 {"id": 8682, "ch": "erfann_finance", "ms": 1798806567000, "symbol": "HOME", "side": "SHORT", "month": "2027-01", "posted": true, "risk_pct": 3.0, "status": "closed", "tp1_r": 0.29758589511753836, "scale_r": 0.02181735985533422, "hit": 1, "t": 1798809900000}
 {"id": 8695, "ch": "erfann_finance", "ms": 1798836156000, "symbol": "WLD", "side": "SHORT", "month": "2027-01", "posted": true, "risk_pct": 2.828, "status": "closed", "tp1_r": 0.2824728682170544, "scale_r": 1.2307932816537503, "hit": 6, "t": 1798843200000}
+{"id": 8712, "ch": "erfann_finance", "ms": 1798865943000, "symbol": "US", "side": "LONG", "month": "2027-01", "posted": true, "risk_pct": 5.455, "status": "closed", "tp1_r": 1.1150000000000004, "scale_r": 0.3594444444444446, "hit": 1, "t": 1798873200000}
+{"id": 8713, "ch": "erfann_finance", "ms": 1798866508000, "symbol": "NEO", "side": "SHORT", "month": "2027-01", "posted": true, "risk_pct": 4.286, "status": "open"}
+{"id": 8715, "ch": "erfann_finance", "ms": 1798874063000, "symbol": "BICO", "side": "LONG", "month": "2027-01", "posted": true, "risk_pct": 4.11, "status": "closed", "tp1_r": 1.1090000000000044, "scale_r": 1.10455555555556, "hit": 2, "t": 1798879500000}
+{"id": 8718, "ch": "erfann_finance", "ms": 1798882265000, "symbol": "MAGMA", "side": "LONG", "month": "2027-01", "posted": true, "risk_pct": 7.087, "status": "open"}
+{"id": 8719, "ch": "erfann_finance", "ms": 1798882290000, "symbol": "UNI", "side": "SHORT", "month": "2027-01", "posted": true, "risk_pct": 3.658, "status": "open"}
+{"id": 8721, "ch": "erfann_finance", "ms": 1798893600000, "symbol": "AAVE", "side": "SHORT", "month": "2027-01", "posted": true, "risk_pct": 1.495, "status": "open"}
